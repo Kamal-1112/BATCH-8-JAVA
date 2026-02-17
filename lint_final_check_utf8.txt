@@ -1,0 +1,67 @@
+﻿
+> batch-8@0.0.0 lint
+> eslint .
+
+
+C:\Users\ELCOT\Desktop\BATCH_8\src\components\Shared\MainLayout.jsx
+  18:18  error  'setUser' is assigned a value but never used. Allowed unused vars must match /^[A-Z_]/u  no-unused-vars
+
+C:\Users\ELCOT\Desktop\BATCH_8\src\components\Shared\StaffLayout.jsx
+  2:27  error  'useLocation' is defined but never used. Allowed unused vars must match /^[A-Z_]/u       no-unused-vars
+  9:18  error  'setUser' is assigned a value but never used. Allowed unused vars must match /^[A-Z_]/u  no-unused-vars
+
+C:\Users\ELCOT\Desktop\BATCH_8\src\components\Shared\StudentLayout.jsx
+  2:27  error  'useLocation' is defined but never used. Allowed unused vars must match /^[A-Z_]/u       no-unused-vars
+  9:18  error  'setUser' is assigned a value but never used. Allowed unused vars must match /^[A-Z_]/u  no-unused-vars
+
+C:\Users\ELCOT\Desktop\BATCH_8\src\context\AuthContext.jsx
+  17:9   error  Error: Calling setState synchronously within an effect can trigger cascading renders
+
+Effects are intended to synchronize state between React and external systems such as manually updating the DOM, state management libraries, or other platform APIs. In general, the body of an effect should do one or both of the following:
+* Update external systems with the latest state from React.
+* Subscribe for updates from some external system, calling setState in a callback function when external state changes.
+
+Calling setState synchronously within an effect body causes cascading renders that can hurt performance, and is not recommended. (https://react.dev/learn/you-might-not-need-an-effect).
+
+  15 |         // Since we initialize from localStorage, we just ensure loading is false
+  16 |         // In a real app, you might verify the token here
+> 17 |         setLoading(false);
+     |         ^^^^^^^^^^ Avoid calling setState() directly within an effect
+  18 |     }, []);
+  19 |
+  20 |     const login = async (email, password) => {  react-hooks/set-state-in-effect
+  60:14  error  Fast refresh only works when a file only exports components. Use a new file to share constants or functions between components                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                               react-refresh/only-export-components
+
+C:\Users\ELCOT\Desktop\BATCH_8\src\pages\Bookings.jsx
+  34:18  error  'error' is defined but never used  no-unused-vars
+
+C:\Users\ELCOT\Desktop\BATCH_8\src\pages\Dashboard.jsx
+  49:18  error  'error' is defined but never used  no-unused-vars
+
+C:\Users\ELCOT\Desktop\BATCH_8\src\pages\Resources.jsx
+  22:18  error  'error' is defined but never used  no-unused-vars
+
+C:\Users\ELCOT\Desktop\BATCH_8\src\pages\StaffDashboard.jsx
+  40:18  error  'error' is defined but never used  no-unused-vars
+
+C:\Users\ELCOT\Desktop\BATCH_8\src\pages\StudentBookings.jsx
+  18:18  error  'error' is defined but never used  no-unused-vars
+  37:22  error  'error' is defined but never used  no-unused-vars
+
+C:\Users\ELCOT\Desktop\BATCH_8\src\pages\StudentDashboard.jsx
+  40:18  error  'error' is defined but never used  no-unused-vars
+
+C:\Users\ELCOT\Desktop\BATCH_8\src\pages\StudentProfile.jsx
+  18:18  error  'error' is defined but never used  no-unused-vars
+
+C:\Users\ELCOT\Desktop\BATCH_8\src\pages\StudentResources.jsx
+  27:18  error  'error' is defined but never used  no-unused-vars
+
+C:\Users\ELCOT\Desktop\BATCH_8\src\pages\Users.jsx
+  22:18  error  'error' is defined but never used  no-unused-vars
+
+C:\Users\ELCOT\Desktop\BATCH_8\src\pages\dashboard\Dashboard.jsx
+  10:41  error  'StatIcon' is defined but never used  no-unused-vars
+
+Γ£û 18 problems (18 errors, 0 warnings)
+

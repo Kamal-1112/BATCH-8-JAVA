@@ -1,0 +1,110 @@
+﻿
+> batch-8@0.0.0 lint
+> eslint .
+
+
+C:\Users\ELCOT\Desktop\BATCH_8\src\components\Shared\MainLayout.jsx
+  25:13  error  Error: Calling setState synchronously within an effect can trigger cascading renders
+
+Effects are intended to synchronize state between React and external systems such as manually updating the DOM, state management libraries, or other platform APIs. In general, the body of an effect should do one or both of the following:
+* Update external systems with the latest state from React.
+* Subscribe for updates from some external system, calling setState in a callback function when external state changes.
+
+Calling setState synchronously within an effect body causes cascading renders that can hurt performance, and is not recommended. (https://react.dev/learn/you-might-not-need-an-effect).
+
+  23 |         const storedUser = localStorage.getItem('user');
+  24 |         if (storedUser) {
+> 25 |             setUser(JSON.parse(storedUser));
+     |             ^^^^^^^ Avoid calling setState() directly within an effect
+  26 |         } else {
+  27 |             navigate('/login');
+  28 |         }  react-hooks/set-state-in-effect
+
+C:\Users\ELCOT\Desktop\BATCH_8\src\components\Shared\StaffLayout.jsx
+  20:13  error  Error: Calling setState synchronously within an effect can trigger cascading renders
+
+Effects are intended to synchronize state between React and external systems such as manually updating the DOM, state management libraries, or other platform APIs. In general, the body of an effect should do one or both of the following:
+* Update external systems with the latest state from React.
+* Subscribe for updates from some external system, calling setState in a callback function when external state changes.
+
+Calling setState synchronously within an effect body causes cascading renders that can hurt performance, and is not recommended. (https://react.dev/learn/you-might-not-need-an-effect).
+
+  18 |                 // Potential role mismatch handling
+  19 |             }
+> 20 |             setUser(userData);
+     |             ^^^^^^^ Avoid calling setState() directly within an effect
+  21 |         } else {
+  22 |             navigate('/login');
+  23 |         }  react-hooks/set-state-in-effect
+
+C:\Users\ELCOT\Desktop\BATCH_8\src\components\Shared\StudentLayout.jsx
+  21:13  error  Error: Calling setState synchronously within an effect can trigger cascading renders
+
+Effects are intended to synchronize state between React and external systems such as manually updating the DOM, state management libraries, or other platform APIs. In general, the body of an effect should do one or both of the following:
+* Update external systems with the latest state from React.
+* Subscribe for updates from some external system, calling setState in a callback function when external state changes.
+
+Calling setState synchronously within an effect body causes cascading renders that can hurt performance, and is not recommended. (https://react.dev/learn/you-might-not-need-an-effect).
+
+  19 |                 // navigate('/dashboard'); 
+  20 |             }
+> 21 |             setUser(userData);
+     |             ^^^^^^^ Avoid calling setState() directly within an effect
+  22 |         } else {
+  23 |             navigate('/login');
+  24 |         }  react-hooks/set-state-in-effect
+
+C:\Users\ELCOT\Desktop\BATCH_8\src\context\AuthContext.jsx
+  16:13  error  Error: Calling setState synchronously within an effect can trigger cascading renders
+
+Effects are intended to synchronize state between React and external systems such as manually updating the DOM, state management libraries, or other platform APIs. In general, the body of an effect should do one or both of the following:
+* Update external systems with the latest state from React.
+* Subscribe for updates from some external system, calling setState in a callback function when external state changes.
+
+Calling setState synchronously within an effect body causes cascading renders that can hurt performance, and is not recommended. (https://react.dev/learn/you-might-not-need-an-effect).
+
+  14 |
+  15 |         if (storedUser && token) {
+> 16 |             setUser(JSON.parse(storedUser));
+     |             ^^^^^^^ Avoid calling setState() directly within an effect
+  17 |         }
+  18 |         setLoading(false);
+  19 |     }, []);  react-hooks/set-state-in-effect
+  61:14  error  Fast refresh only works when a file only exports components. Use a new file to share constants or functions between components                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                               react-refresh/only-export-components
+
+C:\Users\ELCOT\Desktop\BATCH_8\src\pages\Bookings.jsx
+  34:18  error  'error' is defined but never used  no-unused-vars
+
+C:\Users\ELCOT\Desktop\BATCH_8\src\pages\Dashboard.jsx
+  49:18  error  'error' is defined but never used  no-unused-vars
+
+C:\Users\ELCOT\Desktop\BATCH_8\src\pages\Resources.jsx
+  22:18  error  'error' is defined but never used  no-unused-vars
+
+C:\Users\ELCOT\Desktop\BATCH_8\src\pages\StaffDashboard.jsx
+  40:18  error  'error' is defined but never used  no-unused-vars
+
+C:\Users\ELCOT\Desktop\BATCH_8\src\pages\StudentBookings.jsx
+  18:18  error  'error' is defined but never used  no-unused-vars
+  37:22  error  'error' is defined but never used  no-unused-vars
+
+C:\Users\ELCOT\Desktop\BATCH_8\src\pages\StudentDashboard.jsx
+  40:18  error  'error' is defined but never used  no-unused-vars
+
+C:\Users\ELCOT\Desktop\BATCH_8\src\pages\StudentProfile.jsx
+  18:18  error  'error' is defined but never used  no-unused-vars
+
+C:\Users\ELCOT\Desktop\BATCH_8\src\pages\StudentResources.jsx
+  27:18  error  'error' is defined but never used  no-unused-vars
+
+C:\Users\ELCOT\Desktop\BATCH_8\src\pages\Users.jsx
+  22:18  error  'error' is defined but never used  no-unused-vars
+
+C:\Users\ELCOT\Desktop\BATCH_8\src\pages\bookings\BookingForm.jsx
+  5:24  error  'resource' is defined but never used  no-unused-vars
+
+C:\Users\ELCOT\Desktop\BATCH_8\src\pages\dashboard\Dashboard.jsx
+  10:41  error  'Icon' is defined but never used  no-unused-vars
+
+Γ£û 17 problems (17 errors, 0 warnings)
+
